@@ -1,0 +1,17 @@
+body{
+    
+    display:grid;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2px;
+}
+
+.item1 {
+    background-color: purple;
+    
+}
